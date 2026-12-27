@@ -1,0 +1,24 @@
+{
+  "title": "Mango Is a South Indian Word",
+  "voice": "am_fenrir",
+  "speed": 1.1,
+  "lead": 0.15,
+  "outro": 2.1,
+  "gap": 0.18,
+  "music": "bounce",
+  "endcard": ["Which surprised you more?", "A: Mango is Malayalam", "B: Akbar's 100,000 trees", "Comment A or B"],
+  "sources": [
+    "Wikipedia, 'Mango' (etymology: 16th century, from Portuguese manga, from Malayalam manga, ultimately from Tamil; Akbar 'is said to have planted a mango orchard of 100,000 trees near Darbhanga, Bihar')",
+    "Merriam-Webster, 'mango' (Portuguese manga, probably from Malayalam manna; first known use 1582)",
+    "Dictionary.com, 'mango' (1575-85; < Portuguese manga, probably < Malayalam manna)",
+    "Wiktionary, Malayalam 'maanga' (mango; Portuguese manga listed as a descendant)"
+  ],
+  "lines": [
+    { "text": "Every time you say mango, you're speaking Malla-yaalum.", "caps": "Every time | you say | mango, | you're speaking | Malayalam." },
+    { "text": "In Kerala, in South India, the fruit is called maanga.", "caps": "In Kerala, | in South | India, | the fruit | is called | maanga." },
+    { "text": "Portuguese traders borrowed it as manga,", "caps": "Portuguese | traders | borrowed it | as manga," },
+    { "text": "and English had it by the fifteen-eighties.", "caps": "and English | had it | by the 1580s." },
+    { "text": "Back in India, Emperor Akbar is said to have planted a hundred thousand mango trees.", "caps": "Back in | India, | Emperor | Akbar | is said | to have | planted | 100,000 | mango | trees." },
+    { "text": "So the mango in your smoothie still has a South Indian name.", "caps": "So the | mango | in your | smoothie | still has | a South | Indian | name." }
+  ]
+}
